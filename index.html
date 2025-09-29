@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Meu Progresso Fitness</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>📊 Meu Progresso Fitness</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h2>🧮 Calculadora de IMC</h2>
+      <label for="peso">Peso (kg):</label>
+      <input type="number" id="peso" />
+
+      <label for="altura">Altura (cm):</label>
+      <input type="number" id="altura" />
+
+      <button onclick="calcularIMC()">Calcular IMC</button>
+      <div id="resultado"></div>
+    </section>
+
+    <section class="container">
+      <h2>📏 Medidas Corporais</h2>
+      <label for="braco">Braço (cm):</label>
+      <input type="number" id="braco" />
+
+      <label for="cintura">Cintura (cm):</label>
+      <input type="number" id="cintura" />
+
+      <label for="quadril">Quadril (cm):</label>
+      <input type="number" id="quadril" />
+
+      <button onclick="salvarMedidas()">Salvar Medidas</button>
+      <div id="medidasSalvas"></div>
+
+      <canvas id="graficoMedidas" width="400" height="200"></canvas>
+    </section>
+
+    <section class="container">
+      <h2>🔥 TMB + Macros Diários</h2>
+      <label for="idade">Idade:</label>
+      <input type="number" id="idade" />
+
+      <label for="sexo">Sexo:</label>
+      <select id="sexo">
+        <option value="masculino">Masculino</option>
+        <option value="feminino">Feminino</option>
+      </select>
+
+      <label for="objetivo">Objetivo:</label>
+      <select id="objetivo">
+        <option value="manter">Manter peso</option>
+        <option value="ganhar">Ganhar massa</option>
+        <option value="perder">Perder gordura</option>
+      </select>
+
+      <button onclick="calcularTMB()">Calcular TMB e Macros</button>
+      <div id="tmbResultado"></div>
+      <div id="macroResultado"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Fabio • Praia Grande - SP</p>
+  </footer>
+
+  <button onclick="voltarAoTopo()" id="topoBtn" title="Voltar ao topo">⬆️</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
